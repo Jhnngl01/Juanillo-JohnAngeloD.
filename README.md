@@ -1,2 +1,2 @@
-HI there, I'm Jhnngl01!
+Hi there, I'm Jhnngl01!
 
